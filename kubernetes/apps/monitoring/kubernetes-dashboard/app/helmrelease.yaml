@@ -26,11 +26,6 @@ spec:
   uninstall:
     keepHistory: false
   values:
-    extraArgs:
-      - --enable-skip-login
-      - --disable-settings-authorizer
-      - --enable-insecure-login
-      - --token-ttl=32767
     extraEnv:
       - name: TZ
         value: "$TIMEZONE"
@@ -47,6 +42,7 @@ spec:
       annotations:
         cert-manager.io/cluster-issuer: letsencrypt-staging
         hajimari.io/icon: mdi:kubernetes
+        nginx.ingress.kubernetes.io/whitelist-source-range: "10.48.0.0/16,10.49.0.0/16"
       hosts:
         - &host "kubernetes.${SECRET_DOMAIN}"
       tls:
