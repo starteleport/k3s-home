@@ -4,12 +4,12 @@ creation_rules:
     encrypted_regex: "^(data|stringData)$"
     key_groups:
       - age:
-          - age1zs54s2kny8erhux5d9m2p26e7qfgru8pke5pwv5zya3cfthnkd9s8uj9xd
+          - age1wq96u4s02z8kpgdclr4kyvt2ax3s6kaukx0hc3nfdzl0xdwmgq6quh6fdg
   - path_regex: ansible/.*\.sops\.ya?ml
     key_groups:
       - age:
-          - age1zs54s2kny8erhux5d9m2p26e7qfgru8pke5pwv5zya3cfthnkd9s8uj9xd
+          - age1wq96u4s02z8kpgdclr4kyvt2ax3s6kaukx0hc3nfdzl0xdwmgq6quh6fdg
   - path_regex: terraform/.*\.sops\.ya?ml
     key_groups:
       - age:
-          - age1zs54s2kny8erhux5d9m2p26e7qfgru8pke5pwv5zya3cfthnkd9s8uj9xd
+          - age1wq96u4s02z8kpgdclr4kyvt2ax3s6kaukx0hc3nfdzl0xdwmgq6quh6fdg

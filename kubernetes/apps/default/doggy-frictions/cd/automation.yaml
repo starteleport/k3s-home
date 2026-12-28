@@ -5,6 +5,7 @@ metadata:
   name: doggy-frictions
   namespace: default
 spec:
+  suspend: true
   interval: 1m0s
   sourceRef:
     kind: GitRepository
