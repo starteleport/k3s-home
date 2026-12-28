@@ -38,7 +38,7 @@ spec:
         memory: 200Mi
     ingress:
       enabled: true
-      className: nginx
+      className: traefik-nginx
       annotations:
         cert-manager.io/cluster-issuer: letsencrypt-staging
         hajimari.io/icon: mdi:kubernetes

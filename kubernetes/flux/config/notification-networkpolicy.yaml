@@ -19,8 +19,8 @@ spec:
               kubernetes.io/metadata.name: networking
           podSelector:
             matchLabels:
-              app.kubernetes.io/name: ingress-nginx
-              app.kubernetes.io/component: controller
+              app.kubernetes.io/name: traefik
+              app.kubernetes.io/instance: traefik-networking
       ports:
         - protocol: TCP
           port: 9292

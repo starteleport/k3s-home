@@ -24,6 +24,10 @@ spec:
     remediation:
       retries: 3
   values:
+    api:
+      dashboard: false
+      insecure: false
+      debug: false
     core:
       strictTLSOptions: true
     ingressClass:
@@ -36,6 +40,7 @@ spec:
         defaultTLSResourcesNamespace: networking
       kubernetesIngressNGINX:
         enabled: true
+        allowSnippetAnnotations: false
         ingressClass: traefik-nginx
         ingressClassByName: true
         proxyBodySize: 104857600
@@ -47,10 +52,12 @@ spec:
         proxyProtocol:
           trustedIPs:
             - 172.31.0.1/32
+            - 172.24.198.122/32
       websecure:
         proxyProtocol:
           trustedIPs:
             - 172.31.0.1/32
+            - 172.24.198.122/32
         forwardedHeaders:
           trustedIPs:
             - 173.245.48.0/20

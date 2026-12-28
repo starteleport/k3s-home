@@ -11,7 +11,7 @@ metadata:
     external-dns.home.arpa/enabled: "true"
     hajimari.io/icon: video-input-antenna
 spec:
-  ingressClassName: nginx
+  ingressClassName: traefik-nginx
   tls:
     - hosts:
         - &host "doggy-frictions.${SECRET_DOMAIN}"
