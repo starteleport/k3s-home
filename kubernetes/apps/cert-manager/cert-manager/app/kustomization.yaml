@@ -6,6 +6,15 @@ resources:
   - ./cert-manager.crds.yaml
   - ./helmrelease.yaml
   - ./prometheusrule.yaml
+patches:
+  - target:
+      group: apiextensions.k8s.io
+      version: v1
+      kind: CustomResourceDefinition
+    patch: |-
+      - op: add
+        path: /metadata/annotations/kustomize.toolkit.fluxcd.io~1prune
+        value: disabled
 configMapGenerator:
   - name: cert-manager-dashboard
     files:
