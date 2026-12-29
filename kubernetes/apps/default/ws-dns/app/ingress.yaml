@@ -5,11 +5,12 @@ metadata:
   name: ws-dns
   namespace: default
   annotations:
+    nginx.ingress.kubernetes.io/whitelist-source-range: "10.48.0.0/16,10.49.0.0/16"
     external-dns.alpha.kubernetes.io/target: "ipv4.${SECRET_DOMAIN}"
-    external-dns.alpha.kubernetes.io/cloudflare-proxied: "true"
+    external-dns.alpha.kubernetes.io/cloudflare-proxied: "false"
     external-dns.home.arpa/enabled: "true"
 spec:
-  ingressClassName: nginx
+  ingressClassName: traefik-nginx
   rules:
     - host: "ws.${SECRET_DOMAIN}"
       http:
